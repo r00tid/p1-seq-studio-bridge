@@ -1,0 +1,17 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Editor and temporary files
+*.swp
+*.swo
+*.tmp
+*.bak
+*.log
+*~
+
+# Local release builds (distributed via GitHub Releases)
+release/
