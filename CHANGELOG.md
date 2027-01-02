@@ -2,6 +2,14 @@
 
 All notable changes to **P-1 Sequencer** and **P-1 Sequencer Studio Bridge** are documented in this file across every version increment.
 
+## v0.2.1.34 (P-1 Sequencer & User Manual) - 2027-01-02
+
+### Added & Improved (P-1 Sequencer Community `@10` & Companion Manual)
+
+- **Native Drum Kit Pad Names (Sequins Patches `1.2+`):** P-1 Sequencer now reads connected sample `kit`, `drum(kit)`, and `drum_machine` pad names directly via Sequins Patches' `patches.connections` (`target.drums`, `also`, `muted`/`soloed`, and `noteName()`) — working across tracks and through `strum`, `ratchet`, and `quantize` with no Studio Bridge required.
+- **Target Mode & 16-Pad OLED Grid Polish:** Clicking `Patches Kit` while wired to `drum(kit)` maps `C1`–`D#2` cleanly without switching to `GM Drums`; the open 16-pad OLED grid refreshes immediately on pad rename, swap, mute, or solo.
+- **Updated Companion Manual:** `P-1-Sequencer-Manual-v0.2.1.34.pdf` (`134` pages, `0` findings) attached to the `v0.2.1.33` Studio Bridge release. The macOS Studio Bridge binary itself is unchanged from `v0.2.1.33`.
+
 ## v0.2.1.33 - 2027-01-01
 
 ### Added & Improved (Full Expansion Release: v0.2.1.24 - v0.2.1.33)

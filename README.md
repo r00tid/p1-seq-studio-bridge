@@ -21,7 +21,7 @@ Connect your **Ableton Push 1 (User Mode)** and the local **Studio UI** (`http:/
 
 - **macOS 14 or newer** on **Apple Silicon (`arm64`)**
 - **Sequins Patches `1.3.0+`** (required for the Push 1 MIDI Keyboard `io.play` and `REC ARM` `transport.set`; `1.1.0+` for core P-1 control)
-- **P-1 Sequencer `v0.2.1.33+`** installed from the Sequins Patches Community
+- **P-1 Sequencer `v0.2.1.34+`** installed from the Sequins Patches Community (note: from Sequins Patches `1.2+`, P-1 also displays real connected drum kit pad names natively inside the plugin window without requiring the bridge)
 - **Optional:** **Ableton Push 1** connected over USB (User Mode). You can also explore the Studio UI without hardware using `--dry-run --ui --open`.
 
 > Close Ableton Live before starting the bridge with a Push 1, as only one application can drive the Push User Port at a time.
@@ -30,7 +30,7 @@ Connect your **Ableton Push 1 (User Mode)** and the local **Studio UI** (`http:/
 
 ## Quickstart Installation
 
-1. Download `P-1-Controller-Bridge-0.2.1.33-macos-arm64.zip` (`1.99 MB`) and `SHA256SUMS.txt` from GitHub Releases (the complete `P-1-Sequencer-Manual-v0.2.1.33.pdf` is also attached to the release).
+1. Download `P-1-Controller-Bridge-0.2.1.33-macos-arm64.zip` (`1.99 MB`) and `SHA256SUMS.txt` from GitHub Releases (the complete `P-1-Sequencer-Manual-v0.2.1.34.pdf` is also attached to the release).
    - Verified SHA-256 (`P-1-Controller-Bridge-0.2.1.33-macos-arm64.zip`):
      `0d81b33c74d2a801491f8567439ea581fa844bf9e53c6d74adc7ff7d477130ad`
 2. Verify the download integrity and unpack the archive:
